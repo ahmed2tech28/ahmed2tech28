@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Muhammad Ahmed Ali  
 
-🚀 **MERN Stack Developer | 1 Year Experience**  
+🚀 **MERN Stack Developer | 2 Year Experience**  
 
 I specialize in **MongoDB, Express.js, React.js, and Node.js**, building high-performance web applications.
 
