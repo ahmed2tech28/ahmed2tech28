@@ -14,7 +14,7 @@ I specialize in **MongoDB, Express.js, React.js, Node.js**, and **AI integration
 ---
 
 ### 🔗 **Let's Connect!**
-- 💼 [LinkedIn]([https://www.linkedin.com/in/ahmed-ali-7532a82b1/](https://www.linkedin.com/in/techahmeddotcom))
+- 💼 [LinkedIn](https://www.linkedin.com/in/techahmeddotcom)
 - 🌐 [Portfolio](https://techahmed.com)
 - 📧 Email: ahmedalirana@techahmed.com
 
