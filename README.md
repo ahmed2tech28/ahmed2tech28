@@ -11,19 +11,16 @@ I enjoy turning complex ideas into practical products, experimenting with emergi
 ### 🛠️ Tech Stack
 
 **Frontend**
-
 - React.js, Next.js, TypeScript
 - Tailwind CSS
 
 **Backend & Infrastructure**
-
 - Node.js, Express.js, NestJS
 - Python, FastAPI
 - PostgreSQL, MongoDB, Redis
 - Docker, AWS, Linux, CI/CD
 
 **AI & Automation**
-
 - OpenAI, Anthropic Claude, Gemini
 - LangChain, LangGraph
 - RAG, AI Agents, LLM Integrations
@@ -31,23 +28,22 @@ I enjoy turning complex ideas into practical products, experimenting with emergi
 - MCP (Model Context Protocol)
 
 **Tools & Development**
-
 - Git, GitHub, Postman
 - Claude Code, Cursor, VS Code
 
 ### 🚀 What I'm Building
 
+- [Planfluence](https://planfluence.site) — AI-powered meeting intelligence and project management platform.
+- [Geni Solutions](https://thegenisolutions.com) — Building AI-powered solutions, automation, and modern web applications.
 - AI-powered applications and intelligent agents
-- SaaS products and scalable web platforms
 - RAG systems and LLM-powered workflows
-- Business process automation and AI integrations
 - Developer tools and open-source projects
 
 ### 🤝 Let's Connect
 
-- **Portfolio:** [https://techahmed.com](https://techahmed.com)
-- **LinkedIn:** [https://www.linkedin.com/in/techahmeddotcom](https://www.linkedin.com/in/techahmeddotcom)
-- **Email:** [ahmedalirana@techahmed.com](mailto\:ahmedalirana@techahmed.com)
+- **Portfolio:** [techahmed.com](https://techahmed.com)
+- **LinkedIn:** [techahmeddotcom](https://www.linkedin.com/in/techahmeddotcom)
+- **Email:** [ahmedalirana@techahmed.com](mailto:ahmedalirana@techahmed.com)
 
 ---
 
